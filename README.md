@@ -1,16 +1,38 @@
-## Hi there 👋
+# Goodfaith Branding & Digital Marketing
 
-<!--
-**goodfaithbranding/goodfaithbranding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Goodfaith Branding & Digital Marketing is a human-centred digital growth agency based in Thorold, Ontario, serving Niagara Region, Ontario and businesses across Canada.
 
-Here are some ideas to get you started:
+We help businesses grow through website design, web development, Modern SEO 2.0, local SEO, Google Business Profile optimization, AI SEO, branding, content marketing, social media optimization and digital strategy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## The Goodfaith Difference
+
+Our H-EDGE approach combines technology, data and artificial intelligence with creativity, empathy and human judgment.
+
+Through the Goodfaith Ecosystem, websites, SEO, AI visibility, branding, content and social media work together as one connected digital growth system.
+
+## Services
+
+- Website Design
+- Web Development
+- Modern SEO 2.0
+- Local SEO
+- Google Business Profile Optimization
+- Google Business Profile Reinstatement
+- AI SEO
+- AIO
+- AEO
+- GEO
+- Branding and Visual Identity
+- Content Marketing
+- Social Media Optimization
+- Digital Strategy
+
+## Website
+
+[Visit Goodfaith Branding & Digital Marketing](https://www.goodfaithbranding.ca/)
+
+## Location
+
+Thorold, Ontario, Canada
+
+Serving Niagara Region, Ontario and businesses across Canada.
