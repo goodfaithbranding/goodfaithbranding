@@ -27,6 +27,8 @@ Through the Goodfaith Ecosystem, websites, SEO, AI visibility, branding, content
 - Social Media Optimization
 - Digital Strategy
 
+- Our work focuses on helping businesses improve Google Search visibility, local search rankings, Google Maps presence, AI search discoverability, website performance, brand authority, online credibility and customer engagement.
+
 ## Website
 
 [Visit Goodfaith Branding & Digital Marketing](https://www.goodfaithbranding.ca/)
